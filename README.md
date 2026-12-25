@@ -8,7 +8,7 @@
 
 i'm rayan. i build ai products and apps, and i learn by shipping.
 
-**[walk through my workshop at rayanali.ca](https://rayanali.ca/?3d)**: scroll through it in 3d and try Blender², OneAway and Ray right on their screens. prefer it flat? [simple version](https://rayanali.ca/home).
+**[walk through my workshop at rayanali.ca](https://rayanali.ca/?3d)**: scroll through it in 3d and try Blender², OneAway, Ray and nine more projects right on their screens. prefer it flat? [simple version](https://rayanali.ca/home).
 
 <a href="https://rayanali.ca/?3d"><img src="assets/site.png" width="720" alt="The 3D workshop on rayanali.ca, with Blender², OneAway and Ray on its screens"></a>
 
