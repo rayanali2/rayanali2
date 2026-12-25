@@ -8,6 +8,10 @@
 
 i'm rayan. i build ai products and apps, and i learn by shipping.
 
+**[walk through my workshop at rayanali.ca](https://rayanali.ca/?3d)**: scroll through it in 3d and try Blender², OneAway and Ray right on their screens. prefer it flat? [simple version](https://rayanali.ca/home).
+
+<a href="https://rayanali.ca/?3d"><img src="assets/site.png" width="720" alt="The 3D workshop on rayanali.ca, with Blender², OneAway and Ray on its screens"></a>
+
 ## selected work
 
 <table>
@@ -38,7 +42,5 @@ i'm rayan. i build ai products and apps, and i learn by shipping.
 </table>
 
 also shipped: [demofork](https://demofork-psi.vercel.app/) · [alibi](https://whats-the-alibi.us/) · [unimate](https://devpost.com/software/unimate-iu6ye8) · [margin](https://margin-ec120.vercel.app) · [left behind](https://left-behind-mu.vercel.app/)
-
-<a href="https://rayanali.ca"><img src="assets/site.png" width="480" alt="Screenshot of rayanali.ca"></a>
 
 [rayanali.ca](https://rayanali.ca) · [linkedin](https://www.linkedin.com/in/rayan-ali-22-/) · [x](https://x.com/rayanthedev) · [devpost](https://devpost.com/syedrayanali-08) · [resume](https://rayanali.ca/Rayan_Ali_Resume.pdf)
